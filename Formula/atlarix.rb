@@ -3,28 +3,28 @@
 class Atlarix < Formula
   desc "AI coding agent in your terminal that works with any model"
   homepage "https://atlarix.dev/cli"
-  version "15.26.2"
+  version "15.27.0"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/AmariahAK/atlarix-releases/releases/download/v15.26.2/atlarix-cli-darwin-arm64.tar.gz"
-      sha256 "ed7abc472ba9d255831d2ffff7d2c946d80559f2ebc6ef6f391eb7092c551dcb"
+      url "https://github.com/AmariahAK/atlarix-releases/releases/download/v15.27.0/atlarix-cli-darwin-arm64.tar.gz"
+      sha256 "fddd81dc6c0c82e8d39e56f34822834b4f9c559537fcc1729440483d1cc8bd41"
     end
     on_intel do
-      url "https://github.com/AmariahAK/atlarix-releases/releases/download/v15.26.2/atlarix-cli-darwin-x64.tar.gz"
-      sha256 "5d3e34c04157e53418625822443004d14c87d21e7a6f69d6224706063c187f8f"
+      url "https://github.com/AmariahAK/atlarix-releases/releases/download/v15.27.0/atlarix-cli-darwin-x64.tar.gz"
+      sha256 "23da08e01ca131e34477b6b6adf22110ad74c1714ea36c816df6450d575d126b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/AmariahAK/atlarix-releases/releases/download/v15.26.2/atlarix-cli-linux-arm64.tar.gz"
-      sha256 "a2d2bf99c6ccb2439b2c2643962971fb1fd032b169fa374c614ecbb8324bfe3b"
+      url "https://github.com/AmariahAK/atlarix-releases/releases/download/v15.27.0/atlarix-cli-linux-arm64.tar.gz"
+      sha256 "26a33b80ca3c13008ff3c07cff1872704b76e3dcbe3371003f39087df1ef2e8d"
     end
     on_intel do
-      url "https://github.com/AmariahAK/atlarix-releases/releases/download/v15.26.2/atlarix-cli-linux-x64.tar.gz"
-      sha256 "b35d19d7bdbee3a9b528db503f11935e35d27d45d028d79a73ffcbca81dd784f"
+      url "https://github.com/AmariahAK/atlarix-releases/releases/download/v15.27.0/atlarix-cli-linux-x64.tar.gz"
+      sha256 "a76179eac3b56c297432584a0afbc6034ed36e4654f01a0cb6801794d36db12a"
     end
   end
 
