@@ -1,30 +1,30 @@
 # Rendered by scripts/ci/render-homebrew-formula.mjs on every release and pushed
 # to AmariahAK/homebrew-atlarix (Formula/atlarix.rb). Do not edit there.
 class Atlarix < Formula
-  desc "AI coding agent in your terminal that works with any model"
+  desc "Private AI coding agent"
   homepage "https://atlarix.dev/cli"
-  version "15.37.2"
+  version "15.37.3"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/AmariahAK/atlarix-releases/releases/download/v15.37.2/atlarix-cli-darwin-arm64.tar.gz"
-      sha256 "0644ba5ea8adea0c98aef046be74ef174850a7bc5ff8f355073ee3f9128ea200"
+      url "https://github.com/AmariahAK/atlarix-releases/releases/download/v15.37.3/atlarix-cli-darwin-arm64.tar.gz"
+      sha256 "9c5d44e6d353410aee4776547b81963e71940bdd9e4eddb23af23022c06f3d72"
     end
     on_intel do
-      url "https://github.com/AmariahAK/atlarix-releases/releases/download/v15.37.2/atlarix-cli-darwin-x64.tar.gz"
-      sha256 "1efe734d991e045b9afd368471caa50a93ddaebf33e5dcd86acab70cdf72382b"
+      url "https://github.com/AmariahAK/atlarix-releases/releases/download/v15.37.3/atlarix-cli-darwin-x64.tar.gz"
+      sha256 "f79cab2c89202850273743d1d674389c2aa110e3e765144098d44939da4404ba"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/AmariahAK/atlarix-releases/releases/download/v15.37.2/atlarix-cli-linux-arm64.tar.gz"
-      sha256 "35bcdb40eaf846f75749416bf4b93eaf58043c600ba68f97cf9642a18015d83c"
+      url "https://github.com/AmariahAK/atlarix-releases/releases/download/v15.37.3/atlarix-cli-linux-arm64.tar.gz"
+      sha256 "29cc6f99d2501db4c648f4e02d26cf3e57962dc3ec40f48cddada584763a7649"
     end
     on_intel do
-      url "https://github.com/AmariahAK/atlarix-releases/releases/download/v15.37.2/atlarix-cli-linux-x64.tar.gz"
-      sha256 "62f1bf6be4f160f6bb06816bad90e97149b9d298b28d0a421995e7900a6e18d0"
+      url "https://github.com/AmariahAK/atlarix-releases/releases/download/v15.37.3/atlarix-cli-linux-x64.tar.gz"
+      sha256 "d293437cdbe0d1eda7b547b2aeb2303027d938b8cca02480616574d0503a63c7"
     end
   end
 
