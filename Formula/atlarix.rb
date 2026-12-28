@@ -1,30 +1,30 @@
 # Rendered by scripts/ci/render-homebrew-formula.mjs on every release and pushed
 # to AmariahAK/homebrew-atlarix (Formula/atlarix.rb). Do not edit there.
 class Atlarix < Formula
-  desc "Private AI coding agent"
+  desc "Private AI agent"
   homepage "https://atlarix.dev/cli"
-  version "15.38.0"
+  version "16.0.0"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/AmariahAK/atlarix-releases/releases/download/v15.38.0/atlarix-cli-darwin-arm64.tar.gz"
-      sha256 "c175504e32453ae3655028bdbd310517dc9cda89889ba0a9263661c0bde30d22"
+      url "https://github.com/AmariahAK/atlarix-releases/releases/download/v16.0.0/atlarix-cli-darwin-arm64.tar.gz"
+      sha256 "570eaf26dea0e662703f2e38835acaa1220bd81d3ac4798a280fcb79cd04ff59"
     end
     on_intel do
-      url "https://github.com/AmariahAK/atlarix-releases/releases/download/v15.38.0/atlarix-cli-darwin-x64.tar.gz"
-      sha256 "4f1b15ccbac59ed9a6a980603ebfe74af178e0ed3f86bcac19cd815bc8d342ec"
+      url "https://github.com/AmariahAK/atlarix-releases/releases/download/v16.0.0/atlarix-cli-darwin-x64.tar.gz"
+      sha256 "1f7d9533a55e0da8810a7d7c4a1bf24b414a3809c9002cf73a09aef9d39d74e6"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/AmariahAK/atlarix-releases/releases/download/v15.38.0/atlarix-cli-linux-arm64.tar.gz"
-      sha256 "3108341f4c4827837772619648a57eda8a194e7f36641a486cfcb15485dd8b31"
+      url "https://github.com/AmariahAK/atlarix-releases/releases/download/v16.0.0/atlarix-cli-linux-arm64.tar.gz"
+      sha256 "9c9f64bd430fc8ba03e63a30f1717db6f5d71927fb835794a6ceb775ad97dc25"
     end
     on_intel do
-      url "https://github.com/AmariahAK/atlarix-releases/releases/download/v15.38.0/atlarix-cli-linux-x64.tar.gz"
-      sha256 "2edf7b9bb3e2cb69020eb4c98d85e2d7e998d5f8222258a71530884242dbc55e"
+      url "https://github.com/AmariahAK/atlarix-releases/releases/download/v16.0.0/atlarix-cli-linux-x64.tar.gz"
+      sha256 "41582e82f4e600f5af476d635abb221fc1bc47ecb7a97a9f0a50a7a738f63f38"
     end
   end
 
